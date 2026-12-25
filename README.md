@@ -1,28 +1,69 @@
-# Hi 👋 I'm Mathan Rahul K
+<div align="center">
 
-### Data Analytics | Excel | Python | Web Development
+![Header](https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:00DFD8&height=220&section=header&text=Mathan%20Rahul%20K&fontSize=50&fontColor=ffffff&animation=fadeIn)
 
-- 🌱 Currently learning Data Analytics
-- 💻 Building real-world projects
-- 📊 Interested in Excel and Data Analysis
-- 🚀 Improving my technical skills every day
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=00C9FF&center=true&vCenter=true&width=500&lines=Welcome+to+My+GitHub;Data+Analytics+Enthusiast;Excel+Learner;Building+My+Digital+Future)](https://git.io/typing-svg)
+
+![Profile Views](https://komarev.com/ghpvc/?username=Mathanrahul&color=blue&style=for-the-badge)
+
+</div>
+
+## 👨‍💻 About Me
+
+I am an aspiring Data Analytics enthusiast passionate about learning new technologies, developing practical skills and building a strong professional career.
+
+- 📊 Interested in Data Analytics
+- 📈 Learning Advanced Excel
+- 💻 Exploring Technology
+- 🚀 Focused on Continuous Growth
+- 🎯 Career Goal: Data Analytics
 
 ## 🛠️ Skills & Tools
 
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,github,git,vscode&theme=dark" />
+</p>
 
-## 📂 Projects
+<p align="center">
 
-- [My Portfolio Website](https://mathanrahul.github.io/portfolio/)
-- Excel Projects – Coming Soon
-- Python Projects – Coming Soon
-- Data Analytics Projects – Coming Soon
+![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Data Analytics](https://img.shields.io/badge/Data_Analytics-0078D4?style=for-the-badge)
+![CSV](https://img.shields.io/badge/CSV-00599C?style=for-the-badge)
 
-## 📈 My Goal
+</p>
 
-To continuously learn, build practical projects and grow as a professional in the field of Data Analytics.
+## 📚 Currently Learning
+
+- Advanced Excel
+- Data Cleaning
+- Data Visualization
+- Data Analytics
+- GitHub Management
+
+## 🌐 My Digital Presence
+
+<p align="center">
+
+[![Portfolio](https://img.shields.io/badge/View_My_Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mathanrahul.github.io/portfolio/)
+
+[![GitHub](https://img.shields.io/badge/GitHub_Profile-181717?style=for-the-badge&logo=github)](https://github.com/Mathanrahul)
+
+</p>
+
+## 📊 GitHub Activity
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Mathanrahul&theme=tokyo-night&hide_border=true)
+
+## 🏆 My Goal
+
+To continuously improve my technical knowledge, analytical thinking and professional skills while building a successful career in Data Analytics.
+
+---
+
+<div align="center">
+
+### 💡 Learn • Improve • Grow
+
+![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:00DFD8&height=120&section=footer)
+
+</div>
