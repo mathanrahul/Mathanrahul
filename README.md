@@ -71,3 +71,4 @@ To continuously improve my technical knowledge, analytical thinking and professi
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:007CF0,100:00DFD8&height=120&section=footer)
 
 </div>
+![Snake animation](https://raw.githubusercontent.com/mathanrahul/Mathanrahul/output/github-snake.svg)
