@@ -60,6 +60,10 @@ To continuously improve my technical knowledge, analytical thinking and professi
 
 ---
 
+## 🐍 Contribution Snake
+
+![Snake Animation](https://raw.githubusercontent.com/Mathanrahul/Mathanrahul/output/github-snake.svg)
+
 <div align="center">
 
 ### 💡 Learn • Improve • Grow
